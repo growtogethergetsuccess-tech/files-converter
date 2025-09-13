@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polished File Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>File Converter with Preview</h1>
+
+    <div id="dropZone" class="drop-zone">
+      <p>Drag & Drop a file here or click to select</p>
+      <input type="file" id="fileInput">
+    </div>
+
+    <select id="formatSelect">
+      <option value="pdf/to/jpg" data-accept=".pdf">PDF → JPG</option>
+      <option value="docx/to/pdf" data-accept=".docx">DOCX → PDF</option>
+      <option value="xlsx/to/csv" data-accept=".xlsx">XLSX → CSV</option>
+      <option value="pptx/to/pdf" data-accept=".pptx">PPTX → PDF</option>
+      <option value="jpg/to/pdf" data-accept=".jpg,.jpeg">JPG → PDF</option>
+    </select>
+
+    <button id="convertBtn">Convert</button>
+
+    <div id="progressContainer" class="progress-container" style="display:none;">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <div id="previewContainer" style="display:none; margin-top:20px;">
+      <h3>Preview:</h3>
+      <iframe id="filePreview" style="width:100%; height:400px;" frameborder="0"></iframe>
+    </div>
+
+    <a id="downloadLink" style="display:none;">Download Converted File</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
